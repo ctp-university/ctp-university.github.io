@@ -1,0 +1,15 @@
+baseURL = "https://ctp-university.github.io/"
+title = "CTP University"
+languageCode = "en"
+enableRobotsTXT = true
+
+disableKinds = ["RSS", "taxonomy", "term"]
+
+[pagination]
+  pagerSize = 30
+
+[markup]
+  [markup.goldmark]
+    unsafe = true
+  [markup.goldmark.renderer]
+    unsafe = true
